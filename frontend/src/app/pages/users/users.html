@@ -1,0 +1,15 @@
+<h2>Usuários</h2>
+
+<div>
+  <input [(ngModel)]="name" placeholder="Nome">
+  <input [(ngModel)]="email" placeholder="Email">
+  <button (click)="createUser()">Criar</button>
+</div>
+
+<hr>
+
+<ul>
+  <li *ngFor="let user of users">
+    {{ user.name }} - {{ user.email }}
+  </li>
+</ul>
